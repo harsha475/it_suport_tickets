@@ -2,7 +2,7 @@
 
 {{
     config(
-        target_schema='dbt_dev',
+        target_schema='snapshot',
         unique_key='ticket_id',
         strategy='check',
         check_cols=[
