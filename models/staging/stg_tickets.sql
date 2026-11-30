@@ -1,7 +1,4 @@
-{{ config(
-    materialized='view'
-) }}
-
+-- Staging model: select all ticket fields from the silver source table (source: tickets_source.silver_table)
 select
     ticket_id,
     created_date,
